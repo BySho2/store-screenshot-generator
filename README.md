@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![App Store](https://img.shields.io/badge/App%20Store-supported-0D96F6?logo=apple&logoColor=white)
 ![Google Play](https://img.shields.io/badge/Google%20Play-supported-34A853?logo=googleplay&logoColor=white)
 [![Tests](https://github.com/BySho2/store-screenshot-generator/actions/workflows/tests.yml/badge.svg)](https://github.com/BySho2/store-screenshot-generator/actions/workflows/tests.yml)
@@ -57,7 +57,7 @@ AIエージェントは[共通Skillの手順](skills/store-listing-screenshots/S
 
 - iOS：macOS、Xcode、起動可能なiOS Simulator
 - Android：Android SDK Platform Tools、接続済みのEmulatorまたは端末
-- 共通：Python 3.10以上、ビルド可能な対象アプリ、安全なテストデータ
+- 共通：Python 3.11以上、ビルド可能な対象アプリ、安全なテストデータ
 
 ログイン、署名、実機専用機能などにより自動撮影できない場合は、利用者が用意したスクリーンショットから生成する方式へ切り替えます。このSkillは掲載画像を生成しますが、App Store ConnectやGoogle Play Consoleへのアップロード・公開は行いません。
 
