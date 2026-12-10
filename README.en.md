@@ -2,7 +2,7 @@
 
 [日本語](README.md)
 
-![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![App Store](https://img.shields.io/badge/App%20Store-supported-0D96F6?logo=apple&logoColor=white)
 ![Google Play](https://img.shields.io/badge/Google%20Play-supported-34A853?logo=googleplay&logoColor=white)
 [![Tests](https://github.com/BySho2/store-screenshot-generator/actions/workflows/tests.yml/badge.svg)](https://github.com/BySho2/store-screenshot-generator/actions/workflows/tests.yml)
@@ -56,7 +56,7 @@ The agent follows the [shared Skill workflow](skills/store-listing-screenshots/S
 
 - iOS: macOS, Xcode, and a bootable iOS Simulator
 - Android: Android SDK Platform Tools and a connected emulator or device
-- Shared: Python 3.10 or later, a buildable target app, and safe sample data
+- Shared: Python 3.11 or later, a buildable target app, and safe sample data
 
 If login, signing, hardware-only features, or another dependency prevents automated capture, the workflow switches to screenshots supplied by the user. The Skill generates listing images; it does not upload or publish them through App Store Connect or Google Play Console.
 
